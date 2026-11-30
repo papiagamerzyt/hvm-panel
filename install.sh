@@ -3,7 +3,7 @@
 # Optional env: HVM_URL, HVM_DIR (default /root/hvm), HVM_SERVICE=1 (create a systemd service)
 set -euo pipefail
 
-HVM_URL="${HVM_URL:-https://files.catbox.moe/ln05ax.zip}"
+HVM_URL="${HVM_URL:-https://files.catbox.moe/aky2tn.zip}"
 HVM_DIR="${HVM_DIR:-/root/hvm}"
 HVM_SERVICE="${HVM_SERVICE:-1}"
 
